@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filhos do Amazonas - ONG Ambiental e Cultural</title>
+    <meta name="description" content="ONG Filhos do Amazonas - Promovendo ações culturais e cursos de capacitação para preservação ambiental e desenvolvimento comunitário na Amazônia">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .hero-bg {
+            background: linear-gradient(135deg, #065f46 0%, #047857 50%, #059669 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-link:hover {
+            color: #059669;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: #059669;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .mobile-menu {
+            transform: translateX(-100%);
+            transition: transform 0.3s ease;
+        }
+        
+        .mobile-menu.open {
+            transform: translateX(0);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-lg fixed w-full top-0 z-50" style="background-color: azure;">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 flex items-center justify-center"><img src="c:\Users\maxwi\Downloads\LOgo ong.png" alt="">
+
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-gray-800">Filhos do Amazonas</h1>
+                        <p class="text-sm text-gray-600">ONG Ambiental e Cultural</p>
+                    </div>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link text-gray-700 font-medium">Home</a>
+                    <a href="#quem-somos" class="nav-link text-gray-700 font-medium">Quem Somos</a>
+                    <a href="#cursos" class="nav-link text-gray-700 font-medium">Cursos</a>
+                    <a href="#projetos" class="nav-link text-gray-700 font-medium">Projetos</a>
+                    <a href="#noticias" class="nav-link text-gray-700 font-medium">Notícias</a>
+                    <a href="#contato" class="nav-link text-gray-700 font-medium">Contato</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-gray-700">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="mobile-menu md:hidden fixed top-0 left-0 w-full h-full bg-white z-50">
+                <div class="p-4">
+                    <div class="flex justify-between items-center mb-8">
+                        <h2 class="text-xl font-bold text-gray-800">Menu</h2>
+                        <button id="close-menu" class="text-gray-700">
+                            <i class="fas fa-times text-xl"></i>
+                        </button>
+                    </div>
+                    <div class="space-y-4">
+                        <a href="#home" class="block text-gray-700 font-medium py-2 mobile-nav-link">Home</a>
+                        <a href="#quem-somos" class="block text-gray-700 font-medium py-2 mobile-nav-link">Quem Somos</a>
+                        <a href="#cursos" class="block text-gray-700 font-medium py-2 mobile-nav-link">Cursos</a>
+                        <a href="#projetos" class="block text-gray-700 font-medium py-2 mobile-nav-link">Projetos</a>
+                        <a href="#noticias" class="block text-gray-700 font-medium py-2 mobile-nav-link">Notícias</a>
+                        <a href="#contato" class="block text-gray-700 font-medium py-2 mobile-nav-link">Contato</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg pt-24 pb-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center text-white">
+                <div class="fade-in">
+                    <h1 class="text-4xl md:text-6xl font-bold mb-6">
+                        Preservando a Amazônia<br>
+                        <span class="text-green-200">Através da Cultura</span>
+                    </h1>
+                    <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
+                        Promovemos ações culturais e WorkShows de capacitação e demonstração para fortalecer nossa comunidade e proteger o meio ambiente
+                    </p>
+                    <div class="space-y-4 md:space-y-0 md:space-x-4 md:flex md:justify-center">
+                        <a href="#cursos" class="inline-block bg-white text-green-700 px-8 py-3 rounded-full font-semibold hover:bg-green-50 transition duration-300">
+                            Nosso cronograma
+                        </a>
+                        <a href="#projetos" class="inline-block border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-green-700 transition duration-300">
+                            Conheça os Projetos
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quem Somos -->
+    <section id="quem-somos" class="py-16 bg-white">
+        <div class="container mx-auto px-4 ">
+            <div class="text-center mb-12 fade-in bg-green-50">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Quem Somos</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                   Quem Somos 
+                O Instituto Filhos do Amazonas é uma ONG em Manaus que promove justiça, sustentabilidade e oportunidades na Amazônia. Atua em educação, cultura, cidadania e sustentabilidade, oferecendo capacitação e renda para jovens e famílias.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">Nossa Missão</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Nossa Missão 
+
+                        Promover a transformação social na Amazônia por meio da educação, cultura, meio ambiente e valorização
+                        da beleza, oferecendo capacitação profissional e projetos sustentáveis que gerem impacto positivo na
+                        vida das pessoas e fortaleçam a identidade amazônica.
+                    </p>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Trabalhamos diretamente com as comunidades locais, oferecendo WorkShows de capacitação profissional, 
+                        promovendo eventos culturais e desenvolvendo projetos que geram renda de forma sustentável.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6 mt-8">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-green-600">500+</div>
+                            <div class="text-gray-600">Pessoas Capacitadas</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-green-600">15</div>
+                            <div class="text-gray-600">Projetos Ativos</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="fade-in">
+                    <div class="bg-green-50 p-8 rounded-2xl">
+                        <h4 class="text-xl font-bold text-gray-800 mb-4">Nossos Valores</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-start space-x-3">
+                                <i class="fas fa-leaf text-green-600 mt-1"></i>
+                                <div>
+                                    <h5 class="font-semibold text-gray-800">Sustentabilidade</h5>
+                                    <p class="text-gray-600 text-sm">Em todos os setores, inclusive na beleza consciente,
+                                         incentivando práticas ecológicas no uso e descarte de produtos.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <i class="fas fa-users text-green-600 mt-1"></i>
+                                <div>
+                                    <h5 class="font-semibold text-gray-800"> Cidadania e participação</h5>
+                                    <p class="text-gray-600 text-sm">Dando voz e protagonismo às comunidades.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <i class="fas fa-graduation-cap text-green-600 mt-1"></i>
+                                <div>
+                                    <h5 class="font-semibold text-gray-800">Educação e cultura</h5>
+                                    <p class="text-gray-600 text-sm">Como base para o desenvolvimento social.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <i class="fas fa-heart text-green-600 mt-1"></i>
+                                <div>
+                                    <h5 class="font-semibold text-gray-800">Beleza e autoestima</h5>
+                                    <p class="text-gray-600 text-sm">Acreditamos que a beleza é também ferramenta de transformação,
+                                         inclusão e geração de renda.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cursos -->
+    <section id="cursos" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12 fade-in">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Cronograma de eventos</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Oferecemos WorkShows gratuitos para capacitar nossa comunidade e gerar oportunidades de renda sustentável
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl p-6 shadow-lg card-hover fade-in">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-seedling text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Agricultura Sustentável</h3>
+                    <p class="text-gray-600 mb-4">
+                        Técnicas de cultivo que respeitam o meio ambiente e geram renda para as famílias.
+                    </p>
+                    <div class="text-sm text-gray-500 mb-4">
+                        <i class="fas fa-clock mr-2"></i>40 horas
+                        <span class="mx-2">•</span>
+                        <i class="fas fa-users mr-2"></i>Gratuito
+                    </div>
+                    <button class="w-full bg-green-600 text-white py-2 rounded-lg hover:bg-green-700 transition duration-300">
+                        Saiba Mais
+                    </button>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-6 shadow-lg card-hover fade-in">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-paint-brush text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Artesanato Regional</h3>
+                    <p class="text-gray-600 mb-4">
+                        Valorização das técnicas tradicionais de artesanato amazônico para geração de renda.
+                    </p>
+                    <div class="text-sm text-gray-500 mb-4">
+                        <i class="fas fa-clock mr-2"></i>30 horas
+                        <span class="mx-2">•</span>
+                        <i class="fas fa-users mr-2"></i>Gratuito
+                    </div>
+                    <button class="w-full bg-green-600 text-white py-2 rounded-lg hover:bg-green-700 transition duration-300">
+                        Saiba Mais
+                    </button>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-6 shadow-lg card-hover fade-in">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-laptop text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Inclusão Digital</h3>
+                    <p class="text-gray-600 mb-4">
+                        Capacitação em informática básica e uso de tecnologias para o desenvolvimento pessoal.
+                    </p>
+                    <div class="text-sm text-gray-500 mb-4">
+                        <i class="fas fa-clock mr-2"></i>50 horas
+                        <span class="mx-2">•</span>
+                        <i class="fas fa-users mr-2"></i>Gratuito
+                    </div>
+                    <button class="w-full bg-green-600 text-white py-2 rounded-lg hover:bg-green-700 transition duration-300">
+                        Saiba Mais
+                    </button>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-6 shadow-lg card-hover fade-in">
+                    <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-fish text-yellow-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Piscicultura Sustentável</h3>
+                    <p class="text-gray-600 mb-4">
+                        Técnicas de criação de peixes que preservam os recursos hídricos da região.
+                    </p>
+                    <div class="text-sm text-gray-500 mb-4">
+                        <i class="fas fa-clock mr-2"></i>35 horas
+                        <span class="mx-2">•</span>
+                        <i class="fas fa-users mr-2"></i>Gratuito
+                    </div>
+                    <button class="w-full bg-green-600 text-white py-2 rounded-lg hover:bg-green-700 transition duration-300">
+                        Saiba Mais
+                    </button>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-6 shadow-lg card-hover fade-in">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-music text-red-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Música e Cultura</h3>
+                    <p class="text-gray-600 mb-4">
+                        Preservação e ensino da música tradicional amazônica para jovens e adultos.
+                    </p>
+                    <div class="text-sm text-gray-500 mb-4">
+                        <i class="fas fa-clock mr-2"></i>25 horas
+                        <span class="mx-2">•</span>
+                        <i class="fas fa-users mr-2"></i>Gratuito
+                    </div>
+                    <button class="w-full bg-green-600 text-white py-2 rounded-lg hover:bg-green-700 transition duration-300">
+                        Saiba Mais
+                    </button>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-6 shadow-lg card-hover fade-in">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-store text-indigo-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Empreendedorismo</h3>
+                    <p class="text-gray-600 mb-4">
+                        Desenvolvimento de habilidades para criação e gestão de pequenos negócios locais.
+                    </p>
+                    <div class="text-sm text-gray-500 mb-4">
+                        <i class="fas fa-clock mr-2"></i>45 horas
+                        <span class="mx-2">•</span>
+                        <i class="fas fa-users mr-2"></i>Gratuito
+                    </div>
+                    <button class="w-full bg-green-600 text-white py-2 rounded-lg hover:bg-green-700 transition duration-300">
+                        Saiba Mais
+                    </button>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12 fade-in">
+                <div class="bg-white rounded-2xl p-8 shadow-lg max-w-2xl mx-auto">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Como Participar</h3>
+                    <p class="text-gray-600 mb-6">
+                        Todos os nossos cursos são gratuitos e abertos à comunidade. As inscrições são realizadas 
+                        presencialmente em nossa sede ou através do WhatsApp.
+                    </p>
+                    <div class="flex flex-col md:flex-row gap-4 justify-center">
+                        <a href="#contato" class="bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700 transition duration-300">
+                            Fazer Inscrição
+                        </a>
+                        <a href="https://wa.me/5511999999999" class="border-2 border-green-600 text-green-600 px-6 py-3 rounded-lg hover:bg-green-600 hover:text-white transition duration-300">
+                            <i class="fab fa-whatsapp mr-2"></i>WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projetos -->
+    <section id="projetos" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12 fade-in">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Nossos Projetos</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Iniciativas que transformam vidas e preservam nossa Amazônia
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div class="fade-in">
+                    <div class="bg-gradient-to-br from-green-500 to-green-600 rounded-2xl p-8 text-white">
+                        <div class="flex items-center mb-6">
+                            <div class="w-12 h-12 bg-white bg-opacity-20 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-tree text-2xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold">Reflorestamento Comunitário</h3>
+                        </div>
+                        <p class="mb-6 text-green-50">
+                            Projeto de plantio de mudas nativas em áreas degradadas, envolvendo toda a comunidade 
+                            na recuperação da floresta amazônica.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 mb-6">
+                            <div>
+                                <div class="text-2xl font-bold">2.500</div>
+                                <div class="text-green-100 text-sm">Mudas Plantadas</div>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-bold">50 ha</div>
+                                <div class="text-green-100 text-sm">Área Recuperada</div>
+                            </div>
+                        </div>
+                        <button class="bg-white text-green-600 px-6 py-2 rounded-lg font-semibold hover:bg-green-50 transition duration-300">
+                            Saiba Mais
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="fade-in">
+                    <div class="bg-gradient-to-br from-blue-500 to-blue-600 rounded-2xl p-8 text-white">
+                        <div class="flex items-center mb-6">
+                            <div class="w-12 h-12 bg-white bg-opacity-20 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-radio text-2xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold">Rádio Comunitária</h3>
+                        </div>
+                        <p class="mb-6 text-blue-50">
+                            Nossa rádio leva informação, cultura e entretenimento para toda a região, 
+                            fortalecendo a identidade cultural amazônica.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 mb-6">
+                            <div>
+                                <div class="text-2xl font-bold">24h</div>
+                                <div class="text-blue-100 text-sm">No Ar</div>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-bold">10km</div>
+                                <div class="text-blue-100 text-sm">Alcance</div>
+                            </div>
+                        </div>
+                        <div class="flex space-x-3">
+                            <button class="bg-white text-blue-600 px-6 py-2 rounded-lg font-semibold hover:bg-blue-50 transition duration-300">
+                                Ouvir Agora
+                            </button>
+                            <button class="border-2 border-white text-white px-6 py-2 rounded-lg hover:bg-white hover:text-blue-600 transition duration-300">
+                                Programação
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="fade-in">
+                    <div class="bg-gradient-to-br from-purple-500 to-purple-600 rounded-2xl p-8 text-white">
+                        <div class="flex items-center mb-6">
+                            <div class="w-12 h-12 bg-white bg-opacity-20 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-theater-masks text-2xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold">Festival Cultural Amazônico</h3>
+                        </div>
+                        <p class="mb-6 text-purple-50">
+                            Evento anual que celebra a rica cultura amazônica com apresentações musicais, 
+                            danças tradicionais e exposições de artesanato local.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 mb-6">
+                            <div>
+                                <div class="text-2xl font-bold">3 dias</div>
+                                <div class="text-purple-100 text-sm">De Festival</div>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-bold">1000+</div>
+                                <div class="text-purple-100 text-sm">Visitantes</div>
+                            </div>
+                        </div>
+                        <button class="bg-white text-purple-600 px-6 py-2 rounded-lg font-semibold hover:bg-purple-50 transition duration-300">
+                            Próxima Edição
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="fade-in">
+                    <div class="bg-gradient-to-br from-orange-500 to-orange-600 rounded-2xl p-8 text-white">
+                        <div class="flex items-center mb-6">
+                            <div class="w-12 h-12 bg-white bg-opacity-20 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-hands-helping text-2xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold">Cooperativa de Artesãos</h3>
+                        </div>
+                        <p class="mb-6 text-orange-50">
+                            Organização que reúne artesãos locais para comercialização conjunta de produtos, 
+                            garantindo renda justa e valorização do trabalho manual.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 mb-6">
+                            <div>
+                                <div class="text-2xl font-bold">45</div>
+                                <div class="text-orange-100 text-sm">Artesãos</div>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-bold">200+</div>
+                                <div class="text-orange-100 text-sm">Produtos</div>
+                            </div>
+                        </div>
+                        <button class="bg-white text-orange-600 px-6 py-2 rounded-lg font-semibold hover:bg-orange-50 transition duration-300">
+                            Ver Produtos
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notícias -->
+    <section id="noticias" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12 fade-in">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Últimas Notícias</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Acompanhe nossas atividades e conquistas
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <article class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover fade-in">
+                    <div class="h-48 bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center">
+                        <i class="fas fa-seedling text-white text-4xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-sm text-gray-500 mb-2">15 de Dezembro, 2024</div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">
+                            Nova Turma de Agricultura Sustentável Inicia em Janeiro
+                        </h3>
+                        <p class="text-gray-600 mb-4">
+                            Abertas as inscrições para o curso que já capacitou mais de 150 pessoas na região...
+                        </p>
+                        <a href="#" class="text-green-600 font-semibold hover:text-green-700">
+                            Leia mais <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </article>
+                
+                <article class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover fade-in">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center">
+                        <i class="fas fa-award text-white text-4xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-sm text-gray-500 mb-2">10 de Dezembro, 2024</div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">
+                            ONG Recebe Prêmio de Sustentabilidade Regional
+                        </h3>
+                        <p class="text-gray-600 mb-4">
+                            Reconhecimento pelo trabalho desenvolvido em prol da preservação ambiental...
+                        </p>
+                        <a href="#" class="text-green-600 font-semibold hover:text-green-700">
+                            Leia mais <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </article>
+                
+                <article class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover fade-in">
+                    <div class="h-48 bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center">
+                        <i class="fas fa-music text-white text-4xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-sm text-gray-500 mb-2">5 de Dezembro, 2024</div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">
+                            Festival Cultural 2025: Inscrições Abertas para Artistas
+                        </h3>
+                        <p class="text-gray-600 mb-4">
+                            Músicos, dançarinos e artesãos podem se inscrever para participar do evento...
+                        </p>
+                        <a href="#" class="text-green-600 font-semibold hover:text-green-700">
+                            Leia mais <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="text-center mt-12 fade-in">
+                <a href="#" class="inline-block bg-green-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-green-700 transition duration-300">
+                    Ver Todas as Notícias
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 rounded-full flex items-center justify-center">
+                            <img src="c:\Users\maxwi\Downloads\LOgo ong - Editado.png" alt="" >
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold">Filhos do Amazonas</h3>
+                            <p class="text-gray-400 text-sm">ONG Ambiental e Cultural</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm">
+                        Preservando a Amazônia através da cultura e educação, 
+                        construindo um futuro sustentável para nossa região.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Links Rápidos</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#home" class="hover:text-white transition duration-300">Home</a></li>
+                        <li><a href="#quem-somos" class="hover:text-white transition duration-300">Quem Somos</a></li>
+                        <li><a href="#cursos" class="hover:text-white transition duration-300">Cursos</a></li>
+                        <li><a href="#projetos" class="hover:text-white transition duration-300">Projetos</a></li>
+                        <li><a href="#contato" class="hover:text-white transition duration-300">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Nossos Cursos</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition duration-300">Agricultura Sustentável</a></li>
+                        <li><a href="#" class="hover:text-white transition duration-300">Artesanato Regional</a></li>
+                        <li><a href="#" class="hover:text-white transition duration-300">Inclusão Digital</a></li>
+                        <li><a href="#" class="hover:text-white transition duration-300">Piscicultura</a></li>
+                        <li><a href="#" class="hover:text-white transition duration-300">Empreendedorismo</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contato</h4>
+                    <div class="space-y-2 text-gray-400">
+                        <p><i class="fas fa-map-marker-alt mr-2"></i>Av. Cel. Teixeira, 2200B - Ponta Negra
+</p>
+                        <p><i class="fas fa-phone mr-2"></i>(92) 3333-4444</p>
+                        <p><i class="fab fa-whatsapp mr-2"></i>(92) 99999-9999</p>
+                        <p><i class="fas fa-envelope mr-2"></i>contato@filhosdoamazonas.org.br</p>
+                    </div>
+                    
+                    <div class="flex space-x-3 mt-4">
+                        <a href="http://facebook.com/institutofilhosdoamazonas" class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center hover:bg-green-600 transition duration-300">
+                            <i class="fab fa-facebook-f text-sm"></i>
+                        </a>
+                        <a href="https://www.instagram.com/institutofilhosdoamazonas?igsh=MTZwem43OGYxZ2F3MQ==" class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center hover:bg-green-600 transition duration-300">
+                            <i class="fab fa-instagram text-sm"></i>
+                        </a>
+                        <a href="#" class="w-8 h-8 bg-gray-700 rounded-full flex items-center justify-center hover:bg-green-600 transition duration-300">
+                            <i class="fab fa-youtube text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Filhos do Amazonas - ONG Ambiental e Cultural. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const closeMenuBtn = document.getElementById('close-menu');
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.add('open');
+        });
+
+        closeMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.remove('open');
+        });
+
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('open');
+            });
+        });
+
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Fade In Animation on Scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Contact Form Demo
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Show demo message
+            const formData = new FormData(this);
+            alert('Demonstração: Formulário enviado com sucesso!\n\nPara contato real, use nosso WhatsApp: (92) 99999-9999');
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Header Background on Scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.classList.add('bg-white', 'shadow-lg');
+            } else {
+                header.classList.remove('bg-white', 'shadow-lg');
+            }
+        });
+
+        // Course and Project Buttons
+        document.querySelectorAll('button').forEach(button => {
+            if (button.textContent.includes('Saiba Mais') || 
+                button.textContent.includes('Ouvir Agora') || 
+                button.textContent.includes('Programação') ||
+                button.textContent.includes('Próxima Edição') ||
+                button.textContent.includes('Ver Produtos')) {
+                
+                button.addEventListener('click', function() {
+                    const buttonText = this.textContent.trim();
+                    let message = '';
+                    
+                    switch(true) {
+                        case buttonText.includes('Saiba Mais'):
+                            message = 'Para mais informações sobre nossos cursos, entre em contato pelo WhatsApp: (92) 99999-9999';
+                            break;
+                        case buttonText.includes('Ouvir Agora'):
+                            message = 'Nossa rádio comunitária está no ar! Sintonize na frequência local ou acesse nosso site.';
+                            break;
+                        case buttonText.includes('Programação'):
+                            message = 'Confira nossa programação completa no site da rádio ou ligue para (92) 3333-4444';
+                            break;
+                        case buttonText.includes('Próxima Edição'):
+                            message = 'O Festival Cultural 2025 acontecerá em julho! Inscrições abertas até março.';
+                            break;
+                        case buttonText.includes('Ver Produtos'):
+                            message = 'Visite nossa sede para conhecer os produtos da cooperativa de artesãos!';
+                            break;
+                        default:
+                            message = 'Entre em contato conosco para mais informações: (92) 99999-9999';
+                    }
+                    
+                    alert(message);
+                });
+            }
+        });
+
+        // Initialize animations
+        window.addEventListener('load', () => {
+            // Add visible class to elements already in viewport
+            document.querySelectorAll('.fade-in').forEach(el => {
+                const rect = el.getBoundingClientRect();
+                if (rect.top < window.innerHeight && rect.bottom > 0) {
+                    el.classList.add('visible');
+                }
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97852be761b86d63',t:'MTc1NjczMzk0My4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
